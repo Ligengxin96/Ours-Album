@@ -13,11 +13,11 @@ The client folder is frontend project and the server folder is backend project
 2. In both clinet folder and server folder run: `yarn` or `npm install` to install dependencies
 3. In both clinet folder and server folder run: `yarn start` or `npm start` to start the server in localhost
 
-## `2022-12-30` To `2026-12-22` Ours-Album repo traffic data
+## `2022-12-30` To `2026-12-23` Ours-Album repo traffic data
 
-Total views data: `{ count: 2160, uniques: 619 }`
+Total views data: `{ count: 2161, uniques: 620 }`
 
-Total clones data: `{ count: 3973, uniques: 2709 }`
+Total clones data: `{ count: 3991, uniques: 2719 }`
 
 
 
