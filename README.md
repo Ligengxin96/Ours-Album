@@ -17,7 +17,7 @@ The client folder is frontend project and the server folder is backend project
 
 Total views data: `{ count: 2165, uniques: 624 }`
 
-Total clones data: `{ count: 4015, uniques: 2735 }`
+Total clones data: `{ count: 4004, uniques: 2728 }`
 
 
 
